@@ -12,7 +12,7 @@
 ### a little about me ✿
 
 - AI engineering intern @ Tesla
-- Studying Informatics and Computer Science @ UT Austin
+- Studying Informatics @ UT Austin
 - Founder of Hook 'Em Hacks
 - Curious about what happens inside language models, and how we can make them more reliable
 
